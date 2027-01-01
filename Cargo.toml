@@ -1,0 +1,20 @@
+[package]
+name = "termviai-server"
+version = "0.1.0-beta.1"
+edition = "2024"
+license = "MIT"
+publish = false
+repository = "https://github.com/hanwlax/TermViAI-server"
+description = "Linux PTY service for resumable TermViAI SSH sessions"
+
+[workspace]
+
+[dependencies]
+libc = "0.2"
+ring = "0.17"
+signal-hook = "0.3"
+
+[profile.release]
+strip = true
+lto = "thin"
+codegen-units = 1
